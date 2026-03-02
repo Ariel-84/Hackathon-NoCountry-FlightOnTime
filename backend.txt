@@ -1,5 +1,0 @@
-
-Hola mi  nombre es ariel caferri ,soy de argentina“
-Durante este proyecto trabajé principalmente en la parte del desarrollo backend.
-Me encargué, en parte de implementar validaciones para asegurar que los datos de las predicciones de vuelo sean correctos antes de procesarlos.
-Además, definí el modelo de persistencia, creando la estructura que nos permite guardar una predicción completa dentro del sistema.”
